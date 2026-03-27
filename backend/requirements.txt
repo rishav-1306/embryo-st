@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+opencv-python-headless
+torch
+pydantic-settings
+python-multipart
+numpy
+# Mamba dependencies (Install via wheels below)
+./causal_conv1d-1.2.0.post2-cp310-cp310-win_amd64.whl
+./mamba_ssm-1.2.0.post1-py3-none-any.whl
